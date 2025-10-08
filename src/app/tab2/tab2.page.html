@@ -30,7 +30,9 @@
     </ion-fab-button>
   </ion-fab>
 
-
+<ion-col size="6" *ngFor="let photo of photoService.photos; index as position">
+  <ion-img [src]="photo.webviewPath" (click)="showActionSheet(photo, position)"></ion-img>
+</ion-col>
 
 
   <app-explore-container name="Tab 2 page"></app-explore-container>
