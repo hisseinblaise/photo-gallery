@@ -112,13 +112,13 @@ adb install -r app-debug.apk # adb install -r ./app/build/outputs/apk/debug/app-
 
 ---
 
-## les differentes pages de l'application
+## etape 10 differentes pages de l'application
 
 <img width="1080" height="610" alt="image" src="https://github.com/user-attachments/assets/58ee8eb8-0b8d-4b2c-9238-ff3cbc9976ab" />
 
 
 ---
-## Perspectives 
+## etape 11 Perspectives 
 
 Il y'a des amélioration à effectier que bientôt, je vais le faire inchallah.
 
